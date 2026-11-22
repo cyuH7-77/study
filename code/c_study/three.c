@@ -74,18 +74,47 @@
 
 
 
+// #include <stdio.h>
+// int main(void)
+// {
+//     unsigned int un = 3000000000;
+//     short end = 200;
+//     long big = 65537;
+//     long long verybig = 12345678908642;
+
+//     printf("un = %u and not %d\n", un, un);
+//     printf("end = %hd and %d\n", end, end);
+//     printf("big = %ld and not %hd\n", big, big);
+//     printf("verybig= %lld and not %ld\n", verybig, verybig);
+
+//     return 0;
+// }
+
+
+// #include <stdio.h>
+// int main(void)
+// {
+//     char ch;
+
+//     printf("Please enter a character.\n");
+//     scanf("%c", &ch);
+//     printf("The code for %c is %d.\n", ch, ch);
+
+//     return 0;
+// }
+
+
+
 #include <stdio.h>
 int main(void)
 {
-    unsigned int un = 3000000000;
-    short end = 200;
-    long big = 65537;
-    long long verybig = 12345678908642;
+    char c = 'a';
+    c = c - 32;              // 'a' 是 97，减 32 得 65
+    printf("%c\n", c);       // 输出 A —— 这就是大小写转换的原理
 
-    printf("un = %u and not %d\n", un, un);
-    printf("end = %hd and %d\n", end, end);
-    printf("big = %ld and not %hd\n", big, big);
-    printf("verybig= %lld and not %ld\n", verybig, verybig);
+    char d = '3';
+    int n = d - '0';         // 51 - 48 = 3，字符数字转成真正的整数
+    printf("%d\n", n);       // 输出 3
 
     return 0;
 }
