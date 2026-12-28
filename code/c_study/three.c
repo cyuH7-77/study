@@ -105,16 +105,57 @@
 
 
 
-#include <stdio.h>
-int main(void)
-{
-    char c = 'a';
-    c = c - 32;              // 'a' 是 97，减 32 得 65
-    printf("%c\n", c);       // 输出 A —— 这就是大小写转换的原理
+// #include <stdio.h>
+// int main(void)
+// {
+//     char c = 'a';
+//     c = c - 32;              // 'a' 是 97，减 32 得 65
+//     printf("%c\n", c);       // 输出 A —— 这就是大小写转换的原理
 
-    char d = '3';
-    int n = d - '0';         // 51 - 48 = 3，字符数字转成真正的整数
-    printf("%d\n", n);       // 输出 3
+//     char d = '3';
+//     int n = d - '0';         // 51 - 48 = 3，字符数字转成真正的整数
+//     printf("%d\n", n);       // 输出 3
 
-    return 0;
-}
+//     return 0;
+// }
+
+
+
+// #include <stdio.h>
+// int main(void)
+// {
+//     int a = 65;
+//     char c;
+//     c = a;
+//     printf("%c\n", c);
+
+//     return 0;
+// }
+
+
+
+// #include <stdio.h>
+// int main(void)
+// {
+//     printf("%d \n", (int)sizeof(int));
+//     int a = 5;
+//     printf("%d \n", (int)sizeof(a));
+
+//     return 0;
+// }
+
+
+
+// #include <stdio.h>
+// int main(void)
+// {
+//     int n; char c;
+//     scanf("%d", &n);
+//     scanf("%c", &c);     
+//     printf("%d %c", n, c);
+//     return 0;
+// }
+
+
+
+
